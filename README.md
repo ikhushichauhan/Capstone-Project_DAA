@@ -101,6 +101,7 @@ python -m unittest discover -s tests -v
   is shown only for small problems (≤ 3,000 cells).
 * Delete `inventory.db` to reset the app to the sample data.
 
+
 ## Ideas for extension
 
 Item quantities (bounded knapsack), multiple warehouses, CSV import/export, user login.
